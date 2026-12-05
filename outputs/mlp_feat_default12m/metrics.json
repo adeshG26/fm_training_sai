@@ -1,0 +1,92 @@
+{
+  "pooled_oof": {
+    "roc_auc": 0.8394952505121995,
+    "pr_auc": 0.18079264255385313,
+    "recall@5%": 0.6190476417541504,
+    "precision@5%": 0.05627705529332161,
+    "lift@5%": 12.388991645784117,
+    "ks": 0.5916371763829391,
+    "brier": 0.02333915934500249,
+    "caught_in_top": "26 of 42"
+  },
+  "pooled_oof_95pct_bootstrap": {
+    "roc_auc": [
+      0.7541441917142556,
+      0.9095804316174151
+    ],
+    "pr_auc": [
+      0.08393882421078117,
+      0.3113038714778224
+    ],
+    "recall@5%": [
+      0.47058823704719543,
+      0.7636630892753601
+    ]
+  },
+  "pooled_oof_at_val_threshold": {
+    "precision": 0.2857142857142857,
+    "recall": 0.14285714285714285,
+    "f1": 0.19047619047619047,
+    "tp": 6,
+    "fp": 15,
+    "tn": 9189,
+    "fn": 36
+  },
+  "per_fold_mean_std": {
+    "roc_auc": [
+      0.883117595194798,
+      0.04409748881964391
+    ],
+    "pr_auc": [
+      0.23510545050361964,
+      0.16258032248235899
+    ],
+    "recall@5%": [
+      0.5527777820825577,
+      0.20563061901142207
+    ],
+    "ks": [
+      0.6969473768457071,
+      0.052174204948047434
+    ],
+    "brier": [
+      0.023341095314080285,
+      0.011605926212443399
+    ]
+  },
+  "data": {
+    "n": 9246,
+    "positives": 42,
+    "base_rate": 0.004542504902929068
+  },
+  "config": {
+    "embeddings": "/home/adesh.gawai/fm_training/fm_training_sai/pragmatiq/embeddings.parquet",
+    "labels": "/home/adesh.gawai/fm_training/fm_training_sai/pragmatiq/data/client/labels/default_12m.parquet",
+    "inputs": "feat",
+    "features": "/home/adesh.gawai/fm_training/fm_training_sai/outputs/features_default12m.parquet",
+    "out": "/home/adesh.gawai/fm_training/fm_training_sai/outputs/mlp_feat_default12m",
+    "folds": 5,
+    "val_frac": 0.2,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "hidden": [
+      128,
+      64
+    ],
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "batch_size": 256,
+    "max_epochs": 200,
+    "patience": 20,
+    "grad_clip": 1.0,
+    "pos_weight": "auto",
+    "top_frac": 0.05,
+    "n_boot": 1000,
+    "device": "cuda"
+  },
+  "runtime_sec": 33.4
+}

@@ -26,3 +26,34 @@ bin/
 
 # Notebook checkpoints
 .ipynb_checkpoints/
+
+# Model weights / checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Experiment outputs: ignore everything, then whitelist what we keep
+/outputs/*
+
+# Keep these runs in full (overrides the global *.parquet rule too)
+!/outputs/lgbm_feat_default12m/
+!/outputs/lgbm_feat_default12m/**
+!/outputs/lgbm_feat_emb_default12m/
+!/outputs/lgbm_feat_emb_default12m/**
+!/outputs/lr_emb_default12m/
+!/outputs/lr_emb_default12m/**
+
+# MLP runs: keep only plots/ and metrics.json
+!/outputs/mlp_default12m/
+/outputs/mlp_default12m/*
+!/outputs/mlp_default12m/plots/
+!/outputs/mlp_default12m/metrics.json
+!/outputs/mlp_feat_default12m/
+/outputs/mlp_feat_default12m/*
+!/outputs/mlp_feat_default12m/plots/
+!/outputs/mlp_feat_default12m/metrics.json
+!/outputs/mlp_feat_emb_default12m/
+/outputs/mlp_feat_emb_default12m/*
+!/outputs/mlp_feat_emb_default12m/plots/
+!/outputs/mlp_feat_emb_default12m/metrics.json

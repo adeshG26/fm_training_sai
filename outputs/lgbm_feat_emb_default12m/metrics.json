@@ -1,0 +1,89 @@
+{
+  "pooled_oof": {
+    "roc_auc": 0.8468704083110863,
+    "pr_auc": 0.042351634227199966,
+    "recall@5%": 0.4761904776096344,
+    "precision@5%": 0.043290045112371445,
+    "lift@5%": 9.52999414143889,
+    "ks": 0.7020860495436767,
+    "brier": 0.0044823490333959414,
+    "caught_in_top": "20 of 42"
+  },
+  "pooled_oof_95pct_bootstrap": {
+    "roc_auc": [
+      0.7676173130306505,
+      0.9184157257618221
+    ],
+    "pr_auc": [
+      0.024382770244786044,
+      0.0881696216412369
+    ],
+    "recall@5%": [
+      0.3265306055545807,
+      0.6383126318454743
+    ]
+  },
+  "pooled_oof_at_val_threshold": {
+    "precision": 0.05217391304347826,
+    "recall": 0.14285714285714285,
+    "f1": 0.07643312101910828,
+    "tp": 6,
+    "fp": 109,
+    "tn": 9095,
+    "fn": 36
+  },
+  "per_fold_mean_std": {
+    "roc_auc": [
+      0.8901133337007036,
+      0.06935152365678297
+    ],
+    "pr_auc": [
+      0.06541464982489091,
+      0.029435323058572226
+    ],
+    "recall@5%": [
+      0.5027777791023255,
+      0.14513722686358457
+    ],
+    "ks": [
+      0.7439446832350619,
+      0.1354409305646608
+    ],
+    "brier": [
+      0.004482316844593914,
+      0.0002914591081788114
+    ]
+  },
+  "data": {
+    "n": 9246,
+    "positives": 42,
+    "base_rate": 0.004542504902929068,
+    "n_columns": 356
+  },
+  "config": {
+    "model": "lgbm_feat_emb",
+    "embeddings": "/home/adesh.gawai/fm_training/fm_training_sai/pragmatiq/embeddings.parquet",
+    "labels": "/home/adesh.gawai/fm_training/fm_training_sai/pragmatiq/data/client/labels/default_12m.parquet",
+    "features": "/home/adesh.gawai/fm_training/fm_training_sai/outputs/features_default12m.parquet",
+    "out": "/home/adesh.gawai/fm_training/fm_training_sai/outputs/lgbm_feat_emb_default12m",
+    "folds": 5,
+    "val_frac": 0.2,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "top_frac": 0.05,
+    "n_boot": 1000,
+    "lr": 0.02,
+    "num_leaves": 15,
+    "min_child_samples": 50,
+    "feature_fraction": 0.7,
+    "lambda_l2": 10.0,
+    "max_rounds": 2000,
+    "early_stop": 100,
+    "scale_pos_weight": 1.0,
+    "C": 1.0
+  },
+  "runtime_sec": 18.9
+}

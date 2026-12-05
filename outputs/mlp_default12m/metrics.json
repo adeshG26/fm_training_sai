@@ -1,0 +1,90 @@
+{
+  "pooled_oof": {
+    "roc_auc": 0.7648124004056207,
+    "pr_auc": 0.01540584368378848,
+    "recall@5%": 0.2142857164144516,
+    "precision@5%": 0.019480518996715546,
+    "lift@5%": 4.288497076613885,
+    "ks": 0.4848202644812814,
+    "brier": 0.08211964659977589,
+    "caught_in_top": "9 of 42"
+  },
+  "pooled_oof_95pct_bootstrap": {
+    "roc_auc": [
+      0.6962851359107104,
+      0.8220223977548841
+    ],
+    "pr_auc": [
+      0.008839506431432342,
+      0.03241959753598839
+    ],
+    "recall@5%": [
+      0.08565476424992084,
+      0.34210526943206787
+    ]
+  },
+  "pooled_oof_at_val_threshold": {
+    "precision": 0.02127659574468085,
+    "recall": 0.023809523809523808,
+    "f1": 0.02247191011235955,
+    "tp": 1,
+    "fp": 46,
+    "tn": 9158,
+    "fn": 41
+  },
+  "per_fold_mean_std": {
+    "roc_auc": [
+      0.7819779932141481,
+      0.06499524306354372
+    ],
+    "pr_auc": [
+      0.0346920841938398,
+      0.038661420353958344
+    ],
+    "recall@5%": [
+      0.23888889104127883,
+      0.17274785499066275
+    ],
+    "ks": [
+      0.527898314558093,
+      0.11102116267382735
+    ],
+    "brier": [
+      0.08211615577869266,
+      0.031177061426245847
+    ]
+  },
+  "data": {
+    "n": 9246,
+    "positives": 42,
+    "base_rate": 0.004542504902929068
+  },
+  "config": {
+    "embeddings": "/home/adesh.gawai/fm_training/fm_training_sai/pragmatiq/embeddings.parquet",
+    "labels": "/home/adesh.gawai/fm_training/fm_training_sai/pragmatiq/data/client/labels/default_12m.parquet",
+    "out": "/home/adesh.gawai/fm_training/fm_training_sai/outputs/mlp_default12m",
+    "folds": 5,
+    "val_frac": 0.2,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "hidden": [
+      128,
+      64
+    ],
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "batch_size": 256,
+    "max_epochs": 200,
+    "patience": 20,
+    "grad_clip": 1.0,
+    "pos_weight": "auto",
+    "top_frac": 0.05,
+    "n_boot": 1000,
+    "device": "cuda"
+  },
+  "runtime_sec": 34.6
+}
